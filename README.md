@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 7,366 · **Forks**: 580 · **Open issues**: 988 · **Contributors**: 98
+- **Stars**: 7,367 · **Forks**: 580 · **Open issues**: 988 · **Contributors**: 98
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 0 | 0 | 8 | 0 | 2 | 0 |
-| last60d | 2026-10-02 | 0 | 0 | 20 | 0 | 3 | 0 |
-| 90d | 2026-09-02 | 0 | 0 | 22 | 0 | 3 | 0 |
-| last180d | 2026-06-04 | 2 | 20 | 35 | 2 | 3 | 71 |
-| 360d | 2025-12-06 | 2 | 31 | 38 | 13 | 6 | 96 |
-| last720d | 2024-12-11 | 2 | 65 | 40 | 29 | 12 | 156 |
+| 30d | 2026-11-02 | 0 | 0 | 8 | 0 | 2 | 0 |
+| last60d | 2026-10-03 | 0 | 0 | 19 | 0 | 3 | 0 |
+| 90d | 2026-09-03 | 0 | 0 | 22 | 0 | 3 | 0 |
+| last180d | 2026-06-05 | 2 | 20 | 35 | 2 | 3 | 71 |
+| 360d | 2025-12-07 | 2 | 31 | 38 | 13 | 6 | 96 |
+| last720d | 2024-12-12 | 2 | 65 | 40 | 29 | 12 | 156 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for jrnl lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T17:19:16Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T21:30:15Z._
