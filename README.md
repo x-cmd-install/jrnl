@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 7,375 · **Forks**: 584 · **Open issues**: 988 · **Contributors**: 98
+- **Stars**: 7,376 · **Forks**: 584 · **Open issues**: 988 · **Contributors**: 98
 
 ## Totals (cumulative)
 
@@ -57,12 +57,25 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 0 | 0 | 12 | 0 | 1 | 0 |
-| last60d | 2026-10-14 | 0 | 0 | 22 | 0 | 2 | 0 |
-| 90d | 2026-09-14 | 0 | 0 | 28 | 1 | 2 | 0 |
-| last180d | 2026-06-16 | 2 | 20 | 42 | 3 | 2 | 71 |
-| 360d | 2025-12-18 | 2 | 31 | 45 | 13 | 5 | 96 |
-| last720d | 2024-12-23 | 2 | 64 | 46 | 30 | 11 | 156 |
+| 30d | 2026-11-14 | 0 | 0 | 11 | 0 | 1 | 0 |
+| last60d | 2026-10-15 | 0 | 0 | 21 | 0 | 2 | 0 |
+| 90d | 2026-09-15 | 0 | 0 | 28 | 1 | 2 | 0 |
+| last180d | 2026-06-17 | 2 | 20 | 42 | 3 | 2 | 71 |
+| 360d | 2025-12-19 | 2 | 31 | 45 | 13 | 5 | 96 |
+| last720d | 2024-12-24 | 2 | 64 | 46 | 30 | 11 | 156 |
+
+## Distribution status
+
+Reported by **37** distros on [repology.org](https://repology.org/project/jrnl). **11** are ✅ on the latest upstream release, **20** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `4.6` | ✅ latest |
+| Homebrew | `4.6` | ✅ latest |
+| Fedora rawhide | `4.6` | ✅ latest |
+| Nix unstable | `4.2` | ⚠️ outdated |
+| Void | `4.2` | ⚠️ outdated |
+| openSUSE Tumbleweed | `4.2.1` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -73,4 +86,4 @@ Install metadata for jrnl lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T13:23:19Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T14:15:24Z._
