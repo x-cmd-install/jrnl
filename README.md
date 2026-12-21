@@ -43,26 +43,39 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v4.6` (2026-08-07)
-- **Last commit**: 2026-08-08
+- **Last commit**: 2026-12-21
 
 ## Popularity
 
-- **Stars**: 7,384 · **Forks**: 583 · **Open issues**: 988 · **Contributors**: 98
+- **Stars**: 7,384 · **Forks**: 583 · **Open issues**: 988 · **Contributors**: 99
 
 ## Totals (cumulative)
 
-- **Releases**: 51 · **Merged PRs**: 838 · **Open PRs**: 50 · **Closed issues**: 858 · **Open issues**: 130 · **Commits**: 2066
+- **Releases**: 51 · **Merged PRs**: 839 · **Open PRs**: 49 · **Closed issues**: 859 · **Open issues**: 129 · **Commits**: 2068
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 0 | 0 | 10 | 0 | 0 | 0 |
-| last60d | 2026-10-21 | 0 | 0 | 19 | 0 | 2 | 0 |
-| 90d | 2026-09-21 | 0 | 0 | 28 | 1 | 2 | 0 |
-| last180d | 2026-06-23 | 2 | 20 | 42 | 3 | 2 | 71 |
-| 360d | 2025-12-25 | 2 | 31 | 45 | 13 | 5 | 96 |
-| last720d | 2024-12-30 | 2 | 63 | 46 | 30 | 11 | 156 |
+| 30d | 2026-11-21 | 0 | 1 | 9 | 0 | 0 | 2 |
+| last60d | 2026-10-22 | 0 | 1 | 16 | 0 | 2 | 2 |
+| 90d | 2026-09-22 | 0 | 1 | 27 | 1 | 2 | 2 |
+| last180d | 2026-06-24 | 2 | 21 | 41 | 3 | 2 | 73 |
+| 360d | 2025-12-26 | 2 | 32 | 44 | 13 | 5 | 98 |
+| last720d | 2024-12-31 | 2 | 64 | 45 | 30 | 11 | 158 |
+
+## Distribution status
+
+Reported by **37** distros on [repology.org](https://repology.org/project/jrnl). **11** are ✅ on the latest upstream release, **20** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `4.6` | ✅ latest |
+| Homebrew | `4.6` | ✅ latest |
+| Fedora rawhide | `4.6` | ✅ latest |
+| Nix unstable | `4.2` | ⚠️ outdated |
+| Void | `4.2` | ⚠️ outdated |
+| openSUSE Tumbleweed | `4.2.1` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -73,4 +86,4 @@ Install metadata for jrnl lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T04:57:22Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T05:26:19Z._
