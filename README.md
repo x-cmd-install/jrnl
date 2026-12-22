@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 7,384 · **Forks**: 583 · **Open issues**: 988 · **Contributors**: 99
+- **Stars**: 7,384 · **Forks**: 583 · **Open issues**: 988 · **Contributors**: 100
 
 ## Totals (cumulative)
 
-- **Releases**: 51 · **Merged PRs**: 839 · **Open PRs**: 49 · **Closed issues**: 859 · **Open issues**: 129 · **Commits**: 2068
+- **Releases**: 51 · **Merged PRs**: 845 · **Open PRs**: 46 · **Closed issues**: 860 · **Open issues**: 128 · **Commits**: 2079
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 1 | 9 | 0 | 0 | 2 |
-| last60d | 2026-10-22 | 0 | 1 | 16 | 0 | 2 | 2 |
-| 90d | 2026-09-22 | 0 | 1 | 27 | 1 | 2 | 2 |
-| last180d | 2026-06-24 | 2 | 21 | 41 | 3 | 2 | 73 |
-| 360d | 2025-12-26 | 2 | 32 | 44 | 13 | 5 | 98 |
-| last720d | 2024-12-31 | 2 | 64 | 45 | 30 | 11 | 158 |
+| 30d | 2026-11-22 | 0 | 6 | 7 | 0 | 0 | 13 |
+| last60d | 2026-10-23 | 0 | 6 | 14 | 1 | 1 | 13 |
+| 90d | 2026-09-23 | 0 | 6 | 25 | 2 | 1 | 13 |
+| last180d | 2026-06-25 | 2 | 27 | 38 | 4 | 1 | 84 |
+| 360d | 2025-12-27 | 2 | 38 | 41 | 14 | 4 | 109 |
+| last720d | 2025-01-01 | 2 | 70 | 42 | 31 | 10 | 169 |
 
 ## Distribution status
 
@@ -86,4 +86,4 @@ Install metadata for jrnl lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T05:26:19Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T06:42:52Z._
