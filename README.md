@@ -47,35 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 7,384 · **Forks**: 583 · **Open issues**: 988 · **Contributors**: 100
+- **Stars**: 7,384 · **Forks**: 584 · **Open issues**: 988 · **Contributors**: 100
 
 ## Totals (cumulative)
 
-- **Releases**: 51 · **Merged PRs**: 845 · **Open PRs**: 46 · **Closed issues**: 860 · **Open issues**: 128 · **Commits**: 2079
+- **Releases**: 51 · **Merged PRs**: 845 · **Open PRs**: 47 · **Closed issues**: 860 · **Open issues**: 128 · **Commits**: 2079
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 0 | 6 | 7 | 0 | 0 | 13 |
-| last60d | 2026-10-23 | 0 | 6 | 14 | 1 | 1 | 13 |
-| 90d | 2026-09-23 | 0 | 6 | 25 | 2 | 1 | 13 |
-| last180d | 2026-06-25 | 2 | 27 | 38 | 4 | 1 | 84 |
-| 360d | 2025-12-27 | 2 | 38 | 41 | 14 | 4 | 109 |
-| last720d | 2025-01-01 | 2 | 70 | 42 | 31 | 10 | 169 |
-
-## Distribution status
-
-Reported by **37** distros on [repology.org](https://repology.org/project/jrnl). **11** are ✅ on the latest upstream release, **20** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `4.6` | ✅ latest |
-| Homebrew | `4.6` | ✅ latest |
-| Fedora rawhide | `4.6` | ✅ latest |
-| Nix unstable | `4.2` | ⚠️ outdated |
-| Void | `4.2` | ⚠️ outdated |
-| openSUSE Tumbleweed | `4.2.1` | ⚠️ outdated |
+| 30d | 2026-11-23 | 0 | 6 | 8 | 0 | 0 | 13 |
+| last60d | 2026-10-24 | 0 | 6 | 14 | 1 | 1 | 13 |
+| 90d | 2026-09-24 | 0 | 6 | 26 | 2 | 1 | 13 |
+| last180d | 2026-06-26 | 2 | 27 | 39 | 4 | 1 | 84 |
+| 360d | 2025-12-28 | 2 | 38 | 42 | 14 | 4 | 109 |
+| last720d | 2025-01-02 | 2 | 70 | 43 | 31 | 10 | 169 |
 
 ## Improve this data
 
@@ -86,4 +73,4 @@ Install metadata for jrnl lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T06:42:52Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T05:55:49Z._
