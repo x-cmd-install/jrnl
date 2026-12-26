@@ -14,14 +14,14 @@ x install jrnl
 
 ## Code insight
 
-Total: **15,192** lines of code across **155** files in the top 5 languages.
+Total: **15,193** lines of code across **155** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Python | 6,558 | 413 | 1,675 | 75 |
 | Json | 3,564 | 0 | 0 | 7 |
 | Gherkin | 3,239 | 130 | 488 | 21 |
-| Yaml | 732 | 0 | 1 | 48 |
+| Yaml | 733 | 0 | 1 | 48 |
 | Css | 710 | 42 | 132 | 4 |
 
 ## OpenSSF Scorecard
@@ -43,26 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v4.6` (2026-08-07)
-- **Last commit**: 2026-12-21
+- **Last commit**: 2026-12-26
 
 ## Popularity
 
-- **Stars**: 7,384 · **Forks**: 585 · **Open issues**: 988 · **Contributors**: 100
+- **Stars**: 7,384 · **Forks**: 584 · **Open issues**: 989 · **Contributors**: 100
 
 ## Totals (cumulative)
 
-- **Releases**: 51 · **Merged PRs**: 845 · **Open PRs**: 47 · **Closed issues**: 860 · **Open issues**: 128 · **Commits**: 2079
+- **Releases**: 51 · **Merged PRs**: 847 · **Open PRs**: 45 · **Closed issues**: 861 · **Open issues**: 128 · **Commits**: 2083
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 0 | 5 | 10 | 0 | 0 | 13 |
-| last60d | 2026-10-26 | 0 | 6 | 16 | 1 | 1 | 13 |
-| 90d | 2026-09-26 | 0 | 6 | 28 | 2 | 1 | 13 |
-| last180d | 2026-06-28 | 2 | 27 | 39 | 4 | 1 | 84 |
-| 360d | 2025-12-30 | 2 | 38 | 42 | 14 | 4 | 109 |
-| last720d | 2025-01-04 | 2 | 70 | 43 | 31 | 10 | 169 |
+| 30d | 2026-11-26 | 0 | 6 | 9 | 0 | 1 | 17 |
+| last60d | 2026-10-27 | 0 | 7 | 15 | 1 | 2 | 17 |
+| 90d | 2026-09-27 | 0 | 8 | 26 | 2 | 2 | 17 |
+| last180d | 2026-06-29 | 2 | 29 | 37 | 4 | 2 | 88 |
+| 360d | 2025-12-31 | 2 | 40 | 40 | 14 | 5 | 113 |
+| last720d | 2025-01-05 | 2 | 72 | 41 | 31 | 11 | 173 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for jrnl lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T06:00:42Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T05:53:44Z._
